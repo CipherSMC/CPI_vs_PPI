@@ -23,9 +23,8 @@
 
 ## Comparison Table
 
+![CPI and PPI](CPI_PPI.png)
 
-
-  
 Sources:   [gold-price.live](https://gold-price.live/blog/gold-vs-inflation-cpi-ppi-real-rates-explained.html)  [metalorix.com](https://metalorix.com/en/learn/price-factors/ppi-and-gold-correlation)  [goldpriceforecast.com](https://www.goldpriceforecast.com/explanations/ppi-gold-relationship/)  
 
 ---
