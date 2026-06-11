@@ -34,5 +34,3 @@ Sources:   [gold-price.live](https://gold-price.live/blog/gold-vs-inflation-cpi-
 - **PPI = early warning signal** that helps traders anticipate CPI and prepare for future gold moves.  
 
 👉 If you’re trading gold, watch **CPI for immediate reactions** and **PPI for forward-looking signals**.  
-
-Would you like me to also craft a **Telegram-style caption** (English + Khmer mix) summarizing this for your trading community?
